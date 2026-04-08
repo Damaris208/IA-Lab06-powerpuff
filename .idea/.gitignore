@@ -1,0 +1,6 @@
+/shelf/
+/workspace.xml
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
